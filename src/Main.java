@@ -27,7 +27,9 @@ public class Main {
 
                     case 'S' -> clip.stop();
 
-                    case 'R' -> clip.setFramePosition(0);
+                    case 'R' -> clip.setMicrosecondPosition(0);
+
+                    case 'Q' -> clip.close();
 
 
                 }
