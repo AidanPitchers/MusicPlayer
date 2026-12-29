@@ -31,6 +31,8 @@ public class Main {
 
                     case 'Q' -> clip.close();
 
+                    default -> System.out.println("Enter a real option");
+
 
                 }
 
